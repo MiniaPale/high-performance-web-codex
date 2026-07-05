@@ -1,0 +1,4 @@
+interface:
+  display_name: "High Performance Web Codex"
+  short_description: "Build fast clean web products."
+  default_prompt: "Use this skill to design, implement, review, refactor, or optimize a fast, clean, reliable website or frontend feature."

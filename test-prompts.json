@@ -1,0 +1,37 @@
+[
+  {
+    "prompt": "Build a React landing page that loads fast, feels smooth, and handles slow network gracefully.",
+    "expected": "call",
+    "reason": "Frontend web build with performance and UX constraints."
+  },
+  {
+    "prompt": "Review this dashboard for janky interactions, too much JavaScript, and bad data loading.",
+    "expected": "call",
+    "reason": "Web performance review."
+  },
+  {
+    "prompt": "Design the cache and optimistic update behavior for a product list page.",
+    "expected": "call",
+    "reason": "API-backed UI freshness and consistency."
+  },
+  {
+    "prompt": "Refactor this old frontend module but keep behavior identical.",
+    "expected": "call",
+    "reason": "Web refactoring with maintainability and performance risk."
+  },
+  {
+    "prompt": "Write a native iOS widget.",
+    "expected": "no_call",
+    "reason": "Native mobile, not web."
+  },
+  {
+    "prompt": "Optimize a backend-only nightly ETL job.",
+    "expected": "no_call",
+    "reason": "No website, frontend, or web UX surface."
+  },
+  {
+    "prompt": "Explain what HTTP/2 is in simple terms.",
+    "expected": "maybe",
+    "reason": "Use only if the explanation is tied to a web implementation decision."
+  }
+]
